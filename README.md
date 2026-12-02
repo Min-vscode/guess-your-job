@@ -23,7 +23,7 @@ Inspired by the viral “ladder career” format, the app engages employers and 
 - **Live employer tags** — shows which companies at the fair hire for the predicted field
 - **Confetti reveal** + shareable result text
 - Fully responsive — works on mobile and desktop
-- Zero dependencies — pure HTML, CSS, and vanilla JavaScript
+- Zero dependencies — pure HTML, CSS, and JavaScript
 
 -----
 
